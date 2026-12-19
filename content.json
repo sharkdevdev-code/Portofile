@@ -1,0 +1,104 @@
+{
+  "_help": "Everything on the site comes from this file. Easiest way to edit it: open /editor/ on your site (or editor/index.html) and use the buttons. Images go in the uploads/ folder.",
+  "profile": {
+    "name": "SharkDev",
+    "handle": "SHARKDEV_ALT2",
+    "role": "Roblox developer · Co-founder of RUSHED",
+    "headline": "Roblox games,",
+    "headlineAccent": "built to last.",
+    "intro": "I co-run RUSHED with FatalQuackers and lead To have Fun!!, one of our dev groups. We make our own Roblox games, scout good ones from other devs, and keep them updated.",
+    "location": "Online",
+    "available": true,
+    "availableText": "Open for work",
+    "avatar": "",
+    "robloxUserId": "",
+    "heroImage": "uploads/rushed-banner.jpg",
+    "discord": "sharkdev",
+    "email": "",
+    "socials": [
+      { "label": "Roblox", "url": "https://www.roblox.com/search/users?keyword=SHARKDEV_ALT2" },
+      { "label": "RUSHED", "url": "https://fatalquackers.github.io/rushed/" }
+    ]
+  },
+  "stats": {
+    "useLiveRoblox": true,
+    "extra": [
+      { "value": "2", "label": "Studios co-run" }
+    ]
+  },
+  "studio": {
+    "name": "RUSHED",
+    "url": "https://fatalquackers.github.io/rushed/",
+    "logo": "uploads/rushed-mark.svg",
+    "role": "Co-founder",
+    "text": "RUSHED is run by SHARKDEV_ALT2 and FatalQuackers. Our groups put out our own games, and our scouts look for games that keep their players but have stopped getting updates. If the dev wants to sell, we buy it and keep it going.",
+    "steps": [
+      { "title": "Scouting", "text": "We look for smaller games that hold on to their players, then message the dev about selling or working with us." },
+      { "title": "Our groups", "text": "To have Fun!! and Toaster Productionz are where we make and test our own games before they go public." },
+      { "title": "Updates", "text": "Once a game is ours we keep it going: new content, gamepasses, better thumbnails and the community." }
+    ],
+    "group": { "name": "To have Fun!!", "url": "https://www.roblox.com/communities/1054269862/To-have-Fun#!/about", "id": 1054269862, "role": "Group lead" }
+  },
+  "roblox": {
+    "_help": "places = place IDs (the number in roblox.com/games/<ID>/...). groups = Roblox group IDs; their public games are added automatically.",
+    "places": [91619100760084, 81874565347370, 92738402078843, 100876859260999, 72522098600664, 139574563597312, 134813497851934, 120105641868993, 112755014240984, 85961336724652, 94808001424784, 73075126134235, 117858784686900],
+    "groups": [1054269862]
+  },
+  "projects": [
+    {
+      "title": "RUSHED",
+      "role": "Co-founder",
+      "year": "2026",
+      "image": "uploads/rushed-home.jpg",
+      "text": "The Roblox studio I co-run with FatalQuackers. We build our own games, scout and buy good ones, and keep them growing.",
+      "tags": ["Studio", "Roblox"],
+      "link": "https://fatalquackers.github.io/rushed/"
+    },
+    {
+      "title": "RUSHED game lineup",
+      "role": "Studio games",
+      "year": "2026",
+      "image": "uploads/rushed-games.jpg",
+      "text": "Games across RUSHED and its groups, from Push the Rock to +1 Heat a Knife.",
+      "tags": ["Roblox", "Live games"],
+      "link": "https://fatalquackers.github.io/rushed/games/"
+    },
+    {
+      "title": "To have Fun!!",
+      "role": "Group lead",
+      "year": "2026",
+      "image": "uploads/rushed-team.jpg",
+      "text": "My Roblox dev group under RUSHED, where we make and test our own games before they go public.",
+      "tags": ["Group", "Roblox"],
+      "link": "https://www.roblox.com/communities/1054269862/To-have-Fun#!/about"
+    },
+    {
+      "title": "RUSHED scout dashboard",
+      "role": "Studio tool",
+      "year": "2026",
+      "image": "uploads/rushed-dash.jpg",
+      "text": "The dashboard our scouts use to track games worth buying.",
+      "tags": ["Scouting", "Tools"],
+      "link": "https://fatalquackers.github.io/rushed/dashboard/"
+    }
+  ],
+  "gallery": [
+    { "type": "image", "src": "uploads/rushed-banner.jpg", "caption": "RUSHED" },
+    { "type": "image", "src": "uploads/rushed-games.jpg", "caption": "RUSHED games" },
+    { "type": "image", "src": "uploads/rushed-team.jpg", "caption": "The team" },
+    { "type": "image", "src": "uploads/rushed-dash.jpg", "caption": "Scout dashboard" }
+  ],
+  "services": [
+    { "title": "Game development", "text": "Full Roblox games from idea to launch, built and tested in our groups." },
+    { "title": "Buying games", "text": "Got a game with players that you've stopped updating? We'll make an offer and keep it going." },
+    { "title": "Updates & growth", "text": "New content, gamepasses, thumbnails and community work for games that need a push." }
+  ],
+  "timeline": [
+    { "when": "Now", "title": "Co-founder @ RUSHED", "text": "Running the studio with FatalQuackers: our games, scouting and updates." },
+    { "when": "Now", "title": "Lead @ To have Fun!!", "text": "Leading one of RUSHED's dev groups." }
+  ],
+  "contact": {
+    "title": "Got a game or a project?",
+    "text": "Send me a message on Discord with the link and a bit about it."
+  }
+}
